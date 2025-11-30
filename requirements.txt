@@ -1,0 +1,13 @@
+streamlit
+sentence-transformers
+faiss-cpu
+torch
+pandas
+numpy
+pdfplumber
+openpyxl
+transformers
+pytest
+flake8
+tqdm
+xlsxwriter
